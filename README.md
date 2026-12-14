@@ -6,7 +6,7 @@ A simple network router simulation developed in **C** using dynamic data structu
 
 - Ahmed Chelaifa
 - Anes Touati
-- Meryam Kh d iri
+- Meryam Khdiri
 - Bahae Elmay
 
 ---
